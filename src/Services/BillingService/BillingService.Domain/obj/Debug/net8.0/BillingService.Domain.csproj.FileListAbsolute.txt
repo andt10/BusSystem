@@ -1,0 +1,11 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\bin\Debug\net8.0\BillingService.Domain.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\bin\Debug\net8.0\BillingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\bin\Debug\net8.0\BillingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\BillingService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\BillingService.Domain.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\BillingService.Domain.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\BillingService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\BillingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\refint\BillingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\BillingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Domain\obj\Debug\net8.0\ref\BillingService.Domain.dll

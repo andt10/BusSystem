@@ -1,0 +1,15 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\SchedulingService.Application.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\SchedulingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\SchedulingService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\refint\SchedulingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\ref\SchedulingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\Scheduli.A0A9B886.Up2Date

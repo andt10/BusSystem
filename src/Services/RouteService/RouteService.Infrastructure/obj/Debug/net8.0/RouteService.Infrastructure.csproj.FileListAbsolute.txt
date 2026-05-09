@@ -1,0 +1,17 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\bin\Debug\net8.0\RouteService.Infrastructure.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\bin\Debug\net8.0\RouteService.Infrastructure.runtimeconfig.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\bin\Debug\net8.0\RouteService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\bin\Debug\net8.0\RouteService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\bin\Debug\net8.0\RouteService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\bin\Debug\net8.0\RouteService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteSer.27BD5BDF.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\refint\RouteService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.genruntimeconfig.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\ref\RouteService.Infrastructure.dll

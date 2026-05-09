@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Bus.BuildingBlocks.AspNetCore/1.0.0": {
+        "runtime": {
+          "Bus.BuildingBlocks.AspNetCore.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bus.BuildingBlocks.AspNetCore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

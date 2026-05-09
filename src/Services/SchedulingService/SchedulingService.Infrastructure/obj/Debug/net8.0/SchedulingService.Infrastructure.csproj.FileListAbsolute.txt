@@ -1,0 +1,11 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\SchedulingService.Infrastructure.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\SchedulingService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\SchedulingService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\refint\SchedulingService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\ref\SchedulingService.Infrastructure.dll

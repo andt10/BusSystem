@@ -1,0 +1,17 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\bin\Debug\net8.0\LocationService.Infrastructure.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\bin\Debug\net8.0\LocationService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\bin\Debug\net8.0\LocationService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\refint\LocationService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\ref\LocationService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\bin\Debug\net8.0\LocationService.Infrastructure.runtimeconfig.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\bin\Debug\net8.0\LocationService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\bin\Debug\net8.0\LocationService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\Location.F2EB9669.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.genruntimeconfig.cache

@@ -1,0 +1,11 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\bin\Debug\net8.0\LocationService.Domain.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\bin\Debug\net8.0\LocationService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\bin\Debug\net8.0\LocationService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\LocationService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\LocationService.Domain.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\LocationService.Domain.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\LocationService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\LocationService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\refint\LocationService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\LocationService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Domain\obj\Debug\net8.0\ref\LocationService.Domain.dll

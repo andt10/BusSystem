@@ -1,0 +1,11 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\bin\Debug\net8.0\SchedulingService.Domain.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\bin\Debug\net8.0\SchedulingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\bin\Debug\net8.0\SchedulingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\refint\SchedulingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\ref\SchedulingService.Domain.dll

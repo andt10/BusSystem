@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SchedulingService.Infrastructure/1.0.0": {
+        "runtime": {
+          "SchedulingService.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SchedulingService.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

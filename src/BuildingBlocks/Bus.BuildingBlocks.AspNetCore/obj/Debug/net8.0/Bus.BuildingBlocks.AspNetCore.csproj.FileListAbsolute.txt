@@ -1,0 +1,11 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\bin\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\bin\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\bin\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\refint\Bus.BuildingBlocks.AspNetCore.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\Bus.BuildingBlocks.AspNetCore.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\obj\Debug\net8.0\ref\Bus.BuildingBlocks.AspNetCore.dll

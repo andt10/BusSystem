@@ -1,0 +1,144 @@
+[
+  {
+    "ContainingType": "LocationService.API.Locations.LocationEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLocationEndpoints\u003Eb__0_0",
+    "RelativePath": "api/locations/districts",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "LocationService.API.Locations.CreateDistrictRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LocationService.API.Locations.LocationEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLocationEndpoints\u003Eb__0_1",
+    "RelativePath": "api/locations/districts",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LocationService.API.Locations.LocationEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLocationEndpoints\u003Eb__0_2",
+    "RelativePath": "api/locations/pickup-points",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "LocationService.API.Locations.CreatePickupPointRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LocationService.API.Locations.LocationEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLocationEndpoints\u003Eb__0_3",
+    "RelativePath": "api/locations/pickup-points",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "districtId",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LocationService.API.Locations.LocationEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLocationEndpoints\u003Eb__0_4",
+    "RelativePath": "api/locations/waypoints",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "LocationService.API.Locations.CreateWaypointRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LocationService.API.Locations.LocationEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLocationEndpoints\u003Eb__0_5",
+    "RelativePath": "api/locations/waypoints",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pickupPointId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Program\u002B\u003C\u003Ec",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_1",
+    "RelativePath": "health",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\ApiGateway\\Bus.ApiGateway\\Bus.ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\BillingService\\BillingService.API\\BillingService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\IdentityService\\IdentityService.API\\IdentityService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\LocationService\\LocationService.API\\LocationService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\NotificationService\\NotificationService.API\\NotificationService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\RouteService\\RouteService.API\\RouteService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\SchedulingService\\SchedulingService.API\\SchedulingService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\VehicleService\\VehicleService.API\\VehicleService.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Infrastructure.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\refint\VehicleService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\ref\VehicleService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Infrastructure.runtimeconfig.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleS.E187C719.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.genruntimeconfig.cache

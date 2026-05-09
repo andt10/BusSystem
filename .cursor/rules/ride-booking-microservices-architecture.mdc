@@ -1,0 +1,52 @@
+---
+description: Kiến trúc .NET microservices (đặt xe daily/OT/shuttle) — Clean Architecture, DDD, CQRS, DB per service
+alwaysApply: true
+---
+
+# Ride booking — solution layout
+
+- Root: `src/ApiGateway/`, `src/Services/*`, `src/BuildingBlocks/`, `src/WebApps/`.
+- Mỗi service: `{Service}.API`, `{Service}.Application` (Commands, Queries, DTOs, Interfaces, Validators; thêm `Services/` khi cần orchestration), `{Service}.Domain` (Entities, Enums, ValueObjects, Events), `{Service}.Infrastructure` (Persistence, Repositories, ExternalServices), `{Service}.Tests`.
+- **Database per service** — không chia DB chéo service; giao tiếp qua API hoặc message bus.
+
+# Service boundaries
+
+| Service | Trách nhiệm chính |
+|---------|-------------------|
+| Booking | Daily / OT / Shuttle, lịch sử đặt |
+| Route | Tuyến, lộ trình, mapping điểm đón ↔ route |
+| Location | Tỉnh/TP, quận/huyện, điểm đón (dùng chung) |
+| Pricing | Giá xăng, cấu hình giá, tính km/tuyến, tổng tháng |
+| Provider | NCC, phương tiện |
+| Notification | Email xác nhận, báo cáo chi phí |
+| Identity | AuthN/Z, roles Admin / User / Driver |
+
+# Luồng tham chiếu
+
+- Đặt xe: User → Booking → Route (validate) → Pricing (quote) → Notification (email).
+- Tính tiền tháng: scheduler (Hangfire/Quartz) → Pricing (bookings + fuel) → Notification.
+
+# Naming (CQRS / DDD)
+
+- Commands: `CreateBookingCommand`, `CalculateMonthlyCostCommand`.
+- Queries: `GetRouteByIdQuery`.
+- Domain events: `FuelPriceUpdatedEvent`.
+
+# BuildingBlocks
+
+- `EventBus`, `Common` (BaseEntity, AuditableEntity), `Logging`, `Exceptions`, `Contracts` (DTO/event contracts giữa services).
+
+# Stack gợi ý
+
+- ASP.NET Core (.NET 8+), MediatR, EF Core hoặc Dapper, RabbitMQ/Kafka, Redis, Hangfire, gateway YARP/Ocelot, container hóa.
+
+# Bảo mật & frontend (bắt buộc trong repo này)
+
+- **API**: tuân thủ OWASP API Security (authZ theo resource, validate input, rate limit, không lộ lỗi chi tiết, logging an toàn).
+- **Web**: frontend **theo chức năng** — mỗi feature một folder gói UI + hooks/api liên quan.
+
+# Nâng cao (tùy chọn)
+
+- Saga (đặt xe → thanh toán → email), event sourcing (lịch sử giá nhiên liệu), multi-tenant.
+
+Khi thêm code mới, ưu tiên đặt đúng service/layer và contract; tránh logic pricing/booking trộn vào API gateway.

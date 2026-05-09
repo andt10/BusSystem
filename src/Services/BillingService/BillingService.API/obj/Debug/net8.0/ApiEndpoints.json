@@ -1,0 +1,89 @@
+[
+  {
+    "ContainingType": "BillingService.API.Billing.BillingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapBillingEndpoints\u003Eb__0_0",
+    "RelativePath": "api/billing/periods/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "BillingService.API.Billing.OpenPeriodRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Billing.BillingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapBillingEndpoints\u003Eb__0_2",
+    "RelativePath": "api/billing/periods/{periodId:guid}/calculate",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "periodId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Billing.BillingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapBillingEndpoints\u003Eb__0_1",
+    "RelativePath": "api/billing/periods/{periodId:guid}/lines",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "periodId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "body",
+        "Type": "BillingService.API.Billing.AddLineRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Program\u002B\u003C\u003Ec",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_0",
+    "RelativePath": "health",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

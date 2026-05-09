@@ -1,0 +1,17 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\BillingService.Application.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\BillingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\BillingService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\refint\BillingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\ref\BillingService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\BillingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\bin\Debug\net8.0\BillingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingService.Application.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BillingService\BillingService.Application\obj\Debug\net8.0\BillingS.D2FB365A.Up2Date

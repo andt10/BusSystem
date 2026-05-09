@@ -1,0 +1,15 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\NotificationService.Application.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\NotificationService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\NotificationService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\refint\NotificationService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\ref\NotificationService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\Notifica.DAFDC56B.Up2Date

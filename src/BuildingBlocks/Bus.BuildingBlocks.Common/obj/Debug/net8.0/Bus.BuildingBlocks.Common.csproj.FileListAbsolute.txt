@@ -1,0 +1,11 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\bin\Debug\net8.0\Bus.BuildingBlocks.Common.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\bin\Debug\net8.0\Bus.BuildingBlocks.Common.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\bin\Debug\net8.0\Bus.BuildingBlocks.Common.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\refint\Bus.BuildingBlocks.Common.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\ref\Bus.BuildingBlocks.Common.dll

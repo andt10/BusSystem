@@ -1,0 +1,55 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/ApiGateway/">
+    <Project Path="src/ApiGateway/Bus.ApiGateway/Bus.ApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/Bus.BuildingBlocks.AspNetCore/Bus.BuildingBlocks.AspNetCore.csproj" />
+    <Project Path="src/BuildingBlocks/Bus.BuildingBlocks.Common/Bus.BuildingBlocks.Common.csproj" />
+    <Project Path="src/BuildingBlocks/Bus.BuildingBlocks.Contracts/Bus.BuildingBlocks.Contracts.csproj" />
+    <Project Path="src/BuildingBlocks/Bus.BuildingBlocks.EventBus/Bus.BuildingBlocks.EventBus.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/BillingService/">
+    <Project Path="src/Services/BillingService/BillingService.API/BillingService.API.csproj" />
+    <Project Path="src/Services/BillingService/BillingService.Application/BillingService.Application.csproj" />
+    <Project Path="src/Services/BillingService/BillingService.Domain/BillingService.Domain.csproj" />
+    <Project Path="src/Services/BillingService/BillingService.Infrastructure/BillingService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/LocationService/">
+    <Project Path="src/Services/LocationService/LocationService.API/LocationService.API.csproj" />
+    <Project Path="src/Services/LocationService/LocationService.Application/LocationService.Application.csproj" />
+    <Project Path="src/Services/LocationService/LocationService.Domain/LocationService.Domain.csproj" />
+    <Project Path="src/Services/LocationService/LocationService.Infrastructure/LocationService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/NotificationService/">
+    <Project Path="src/Services/NotificationService/NotificationService.API/NotificationService.API.csproj" />
+    <Project Path="src/Services/NotificationService/NotificationService.Application/NotificationService.Application.csproj" />
+    <Project Path="src/Services/NotificationService/NotificationService.Domain/NotificationService.Domain.csproj" />
+    <Project Path="src/Services/NotificationService/NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/RouteService/">
+    <Project Path="src/Services/RouteService/RouteService.API/RouteService.API.csproj" />
+    <Project Path="src/Services/RouteService/RouteService.Application/RouteService.Application.csproj" />
+    <Project Path="src/Services/RouteService/RouteService.Domain/RouteService.Domain.csproj" />
+    <Project Path="src/Services/RouteService/RouteService.Infrastructure/RouteService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/SchedulingService/">
+    <Project Path="src/Services/SchedulingService/SchedulingService.API/SchedulingService.API.csproj" />
+    <Project Path="src/Services/SchedulingService/SchedulingService.Application/SchedulingService.Application.csproj" />
+    <Project Path="src/Services/SchedulingService/SchedulingService.Domain/SchedulingService.Domain.csproj" />
+    <Project Path="src/Services/SchedulingService/SchedulingService.Infrastructure/SchedulingService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/VehicleService/">
+    <Project Path="src/Services/VehicleService/VehicleService.API/VehicleService.API.csproj" />
+    <Project Path="src/Services/VehicleService/VehicleService.Application/VehicleService.Application.csproj" />
+    <Project Path="src/Services/VehicleService/VehicleService.Domain/VehicleService.Domain.csproj" />
+    <Project Path="src/Services/VehicleService/VehicleService.Infrastructure/VehicleService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/IdentityService/">
+    <Project Path="src/Services/IdentityService/IdentityService.API/IdentityService.API.csproj" />
+    <Project Path="src/Services/IdentityService/IdentityService.Application/IdentityService.Application.csproj" />
+    <Project Path="src/Services/IdentityService/IdentityService.Domain/IdentityService.Domain.csproj" />
+    <Project Path="src/Services/IdentityService/IdentityService.Infrastructure/IdentityService.Infrastructure.csproj" />
+  </Folder>
+</Solution>
