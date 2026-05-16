@@ -1,4 +1,6 @@
 using Bus.BuildingBlocks.AspNetCore;
+using Bus.BuildingBlocks.Observability;
+using Bus.BuildingBlocks.EventBus;
 using IdentityService.API.Identity;
 using IdentityService.Application;
 using IdentityService.Domain.Users;
@@ -9,6 +11,7 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.AddBusObservability("identity", hc => hc.AddSqlServerReady(builder.Configuration, "IdentityDb"));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
 {
@@ -24,13 +27,14 @@ builder.Services.AddSwaggerGen(c =>
 });
 builder.Services.AddIdentityApplication();
 builder.Services.AddIdentityInfrastructure(builder.Configuration);
+builder.Services.AddBusMassTransit(builder.Configuration, "identity", configureConsumers: null);
 
 var app = builder.Build();
 
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<IdentityDbContext>();
-    await db.Database.MigrateAsync();
+    await IdentityDbInitializer.EnsureSchemaAsync(db);
 
     var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<ApplicationRole>>();
     foreach (var roleName in RoleNames.All)
@@ -50,10 +54,14 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseBusDefaults();
+app.UseBusObservability();
 app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapGet("/health", () => Results.Ok(new { status = "ok", service = "identity" }));
 app.MapIdentityEndpoints();
+app.MapUsersEndpoints();
 
 app.Run();
+
+public partial class Program;

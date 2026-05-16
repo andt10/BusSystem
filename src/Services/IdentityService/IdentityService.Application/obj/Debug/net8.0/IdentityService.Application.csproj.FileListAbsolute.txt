@@ -13,3 +13,6 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityServ
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Application\obj\Debug\net8.0\refint\IdentityService.Application.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Application\obj\Debug\net8.0\IdentityService.Application.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Application\obj\Debug\net8.0\ref\IdentityService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Application\obj\Debug\net8.0\IdentityService.Application.sourcelink.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb

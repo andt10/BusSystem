@@ -1,7 +1,8 @@
-import { App, Button, Card, DatePicker, Form, Input, InputNumber, Select, Space, Typography } from 'antd'
+import { App, Button, Card, DatePicker, Form, Input, InputNumber, Select, Space, Table, Typography } from 'antd'
 import dayjs from 'dayjs'
-import { useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import * as api from '../api/billingApi'
+import type { BillingPeriodSummary } from '../api/billingApi'
 import { apiErrorMessage } from '../../../shared/api/http'
 
 const DEMO_SUPPLIER = '11111111-1111-1111-1111-111111111111'
@@ -22,9 +23,102 @@ export function BillingPage() {
   const { message } = App.useApp()
   const [lastPeriodId, setLastPeriodId] = useState<string>('')
   const [total, setTotal] = useState<number | null>(null)
+  const [periods, setPeriods] = useState<BillingPeriodSummary[]>([])
+  const [exportingId, setExportingId] = useState<string | null>(null)
+
+  const loadPeriods = useCallback(async () => {
+    setPeriods(await api.listBillingPeriods())
+  }, [])
+
+  useEffect(() => {
+    void loadPeriods()
+  }, [loadPeriods])
 
   return (
     <Space direction="vertical" style={{ width: '100%' }} size="large">
+      <Card title="Danh sách kỳ thanh toán">
+        <Table
+          rowKey="id"
+          dataSource={periods}
+          size="small"
+          columns={[
+            { title: 'Kỳ', render: (_, r) => `${r.month}/${r.year}` },
+            { title: 'Trạng thái', dataIndex: 'status' },
+            { title: 'Tổng (VND)', dataIndex: 'totalCostVnd' },
+            {
+              title: 'Thao tác',
+              render: (_, r) => (
+                <Space wrap>
+                  <Button
+                    size="small"
+                    onClick={() => {
+                      setLastPeriodId(r.id)
+                      message.info(`Đã chọn kỳ ${r.id}`)
+                    }}
+                  >
+                    Chọn
+                  </Button>
+                  <Button
+                    size="small"
+                    loading={exportingId === r.id}
+                    onClick={async () => {
+                      setExportingId(r.id)
+                      try {
+                        await api.exportBillingPeriodPdf(r.id)
+                        message.success('Đã tải PDF kỳ thanh toán')
+                      } catch (e) {
+                        message.error(apiErrorMessage(e, 'Xuất PDF thất bại'))
+                      } finally {
+                        setExportingId(null)
+                      }
+                    }}
+                  >
+                    Xuất PDF
+                  </Button>
+                  {r.status === 'Draft' && (
+                    <Button
+                      size="small"
+                      danger
+                      onClick={async () => {
+                        await api.deleteBillingPeriod(r.id)
+                        message.success('Đã xóa kỳ')
+                        await loadPeriods()
+                      }}
+                    >
+                      Xóa
+                    </Button>
+                  )}
+                  {r.status === 'Calculated' && (
+                    <Button
+                      size="small"
+                      onClick={async () => {
+                        await api.approveBillingPeriod(r.id)
+                        message.success('Đã duyệt')
+                        await loadPeriods()
+                      }}
+                    >
+                      Duyệt
+                    </Button>
+                  )}
+                  {r.status === 'Approved' && (
+                    <Button
+                      size="small"
+                      onClick={async () => {
+                        await api.closeBillingPeriod(r.id)
+                        message.success('Đã đóng kỳ')
+                        await loadPeriods()
+                      }}
+                    >
+                      Đóng
+                    </Button>
+                  )}
+                </Space>
+              ),
+            },
+          ]}
+        />
+      </Card>
+
       <Typography.Paragraph type="secondary" style={{ marginBottom: 0 }}>
         Gọi qua API Gateway (JWT). Supplier demo từ Vehicle seed:{' '}
         <Typography.Text code>{DEMO_SUPPLIER}</Typography.Text>
@@ -45,6 +139,7 @@ export function BillingPage() {
               const id = res.data.id
               setLastPeriodId(id)
               message.success(`Đã mở kỳ. PeriodId: ${id}`)
+              await loadPeriods()
             } catch (e) {
               message.error(apiErrorMessage(e))
             }
@@ -135,6 +230,7 @@ export function BillingPage() {
               const r = await api.calculateBillingPeriod(v.periodId)
               setTotal(r.totalCostVnd)
               message.success('Đã tính')
+              await loadPeriods()
             } catch (e) {
               message.error(apiErrorMessage(e))
             }

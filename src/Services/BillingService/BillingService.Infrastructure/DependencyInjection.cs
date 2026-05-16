@@ -18,13 +18,17 @@ public static class DependencyInjection
         services.AddDbContext<BillingDbContext>(o => o.UseSqlServer(cs));
         services.AddScoped<IBillingPeriodRepository, BillingPeriodRepository>();
         services.AddScoped<IUnitOfWork>(sp => sp.GetRequiredService<BillingDbContext>());
-        services.AddSingleton<IFuelPriceProvider, StubFuelPriceProvider>();
-
-        services.Configure<VehiclePricingOptions>(configuration.GetSection("VehicleService"));
-        services.AddHttpClient<IVehiclePricingClient, VehiclePricingClient>((sp, client) =>
+        services.Configure<PricingServiceOptions>(configuration.GetSection("PricingService"));
+        services.AddHttpClient<IPricingClient, PricingServiceClient>((sp, client) =>
         {
-            var opt = sp.GetRequiredService<Microsoft.Extensions.Options.IOptions<VehiclePricingOptions>>().Value;
-            client.BaseAddress = new Uri(string.IsNullOrWhiteSpace(opt.BaseUrl) ? "http://localhost:5103" : opt.BaseUrl);
+            var opt = sp.GetRequiredService<Microsoft.Extensions.Options.IOptions<PricingServiceOptions>>().Value;
+            client.BaseAddress = new Uri(string.IsNullOrWhiteSpace(opt.BaseUrl) ? "http://localhost:5110" : opt.BaseUrl);
+            client.Timeout = TimeSpan.FromSeconds(30);
+        });
+        services.AddHttpClient<IFuelPriceProvider, PricingFuelPriceProvider>((sp, client) =>
+        {
+            var opt = sp.GetRequiredService<Microsoft.Extensions.Options.IOptions<PricingServiceOptions>>().Value;
+            client.BaseAddress = new Uri(string.IsNullOrWhiteSpace(opt.BaseUrl) ? "http://localhost:5110" : opt.BaseUrl);
             client.Timeout = TimeSpan.FromSeconds(30);
         });
 

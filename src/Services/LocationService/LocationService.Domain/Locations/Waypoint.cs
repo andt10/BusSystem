@@ -21,4 +21,11 @@ public sealed class Waypoint
             Longitude = longitude,
             Sequence = sequence
         };
+
+    public void Update(double latitude, double longitude, int sequence)
+    {
+        Latitude = latitude;
+        Longitude = longitude;
+        Sequence = sequence;
+    }
 }

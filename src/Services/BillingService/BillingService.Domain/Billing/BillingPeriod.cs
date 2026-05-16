@@ -73,4 +73,14 @@ public sealed class BillingPeriod
             throw new InvalidOperationException("Must be approved before close.");
         Status = BillingPeriodStatus.Closed;
     }
+
+    public void RemoveLine(Guid lineId)
+    {
+        if (Status != BillingPeriodStatus.Draft)
+            throw new InvalidOperationException("Cannot remove lines unless draft.");
+
+        var line = Lines.FirstOrDefault(l => l.Id == lineId)
+                   ?? throw new InvalidOperationException("Line not found.");
+        Lines.Remove(line);
+    }
 }

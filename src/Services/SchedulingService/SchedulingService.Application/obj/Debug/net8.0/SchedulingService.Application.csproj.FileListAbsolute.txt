@@ -13,3 +13,6 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\Scheduling
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.csproj.AssemblyReference.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\Scheduli.A0A9B886.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\SchedulingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\bin\Debug\net8.0\SchedulingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Application\obj\Debug\net8.0\SchedulingService.Application.sourcelink.json

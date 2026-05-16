@@ -17,7 +17,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.EventBus\Bus.BuildingBlocks.EventBus.csproj" />
     <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\Bus.BuildingBlocks.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.Observability\Bus.BuildingBlocks.Observability.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.EventBus\Bus.BuildingBlocks.EventBus.csproj" />
     <ProjectReference Include="..\VehicleService.Application\VehicleService.Application.csproj" />
     <ProjectReference Include="..\VehicleService.Infrastructure\VehicleService.Infrastructure.csproj" />
   </ItemGroup>

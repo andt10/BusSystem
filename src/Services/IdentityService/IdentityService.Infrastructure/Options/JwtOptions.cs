@@ -8,4 +8,5 @@ public sealed class JwtOptions
     public string Issuer { get; set; } = "BusSystem";
     public string Audience { get; set; } = "BusSystem";
     public int AccessTokenMinutes { get; set; } = 60;
+    public int RefreshTokenDays { get; set; } = 14;
 }

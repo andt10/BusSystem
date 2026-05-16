@@ -1,0 +1,16 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\bin\Debug\net8.0\BookingService.Domain.deps.json
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\bin\Debug\net8.0\BookingService.Domain.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.csproj.AssemblyReference.cache
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.AssemblyInfoInputs.cache
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.AssemblyInfo.cs
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.csproj.CoreCompileInputs.cache
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.sourcelink.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingS.FE97399D.Up2Date
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\bin\Debug\net8.0\BookingService.Domain.pdb
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\refint\BookingService.Domain.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\BookingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\BookingService\BookingService.Domain\obj\Debug\net8.0\ref\BookingService.Domain.dll

@@ -7,7 +7,8 @@ namespace IdentityService.Application.Auth.RegisterUser;
 
 public sealed class RegisterUserCommandHandler(
     UserManager<ApplicationUser> userManager,
-    IJwtTokenService jwtTokenService)
+    IJwtTokenService jwtTokenService,
+    IRefreshTokenService refreshTokenService)
     : IRequestHandler<RegisterUserCommand, AuthOperationResponse>
 {
     public async Task<AuthOperationResponse> Handle(RegisterUserCommand request, CancellationToken cancellationToken)
@@ -37,7 +38,12 @@ public sealed class RegisterUserCommandHandler(
         }
 
         var roles = await userManager.GetRolesAsync(user);
-        var token = jwtTokenService.CreateAccessToken(user, roles);
-        return AuthOperationResponse.Ok(token);
+        var access = jwtTokenService.CreateAccessToken(user, roles);
+        var (refresh, refreshSeconds) = await refreshTokenService.IssueAsync(user, cancellationToken);
+        return AuthOperationResponse.Ok(access with
+        {
+            RefreshToken = refresh,
+            RefreshExpiresInSeconds = refreshSeconds
+        });
     }
 }

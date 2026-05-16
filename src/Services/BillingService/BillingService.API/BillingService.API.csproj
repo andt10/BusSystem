@@ -18,6 +18,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\Bus.BuildingBlocks.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.Observability\Bus.BuildingBlocks.Observability.csproj" />
     <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.EventBus\Bus.BuildingBlocks.EventBus.csproj" />
     <ProjectReference Include="..\BillingService.Application\BillingService.Application.csproj" />
     <ProjectReference Include="..\BillingService.Infrastructure\BillingService.Infrastructure.csproj" />

@@ -26,7 +26,10 @@ public sealed class JwtTokenService(IOptions<JwtOptions> options) : IJwtTokenSer
         foreach (var role in roles)
             claims.Add(new Claim(ClaimTypes.Role, role));
 
-        var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_opt.Key));
+        var keyMaterial = string.IsNullOrWhiteSpace(_opt.Key)
+            ? "dev-identity-signing-key-min-32-chars!!"
+            : _opt.Key;
+        var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(keyMaterial));
         var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha256);
         var jwt = new JwtSecurityToken(
             issuer: _opt.Issuer,

@@ -1,5 +1,6 @@
 using System.Text;
 using IdentityService.Application.Auth;
+using IdentityService.Application.Options;
 using IdentityService.Domain.Users;
 using IdentityService.Infrastructure.Options;
 using IdentityService.Infrastructure.Persistence;
@@ -18,6 +19,7 @@ public static class DependencyInjection
     public static IServiceCollection AddIdentityInfrastructure(this IServiceCollection services, IConfiguration configuration)
     {
         services.Configure<JwtOptions>(configuration.GetSection(JwtOptions.SectionName));
+        services.Configure<AppOptions>(configuration.GetSection(AppOptions.SectionName));
 
         var cs = configuration.GetConnectionString("IdentityDb")
                  ?? "Server=(localdb)\\MSSQLLocalDB;Database=IdentityDb;Integrated Security=True;Encrypt=True;TrustServerCertificate=False;";
@@ -42,6 +44,7 @@ public static class DependencyInjection
             .AddDefaultTokenProviders();
 
         services.AddScoped<IJwtTokenService, JwtTokenService>();
+        services.AddScoped<IRefreshTokenService, RefreshTokenService>();
 
         var jwt = configuration.GetSection(JwtOptions.SectionName).Get<JwtOptions>() ?? new JwtOptions();
         var signingKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(

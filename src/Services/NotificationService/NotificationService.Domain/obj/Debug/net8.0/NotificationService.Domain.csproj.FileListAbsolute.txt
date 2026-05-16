@@ -9,3 +9,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\Notifica
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net8.0\refint\NotificationService.Domain.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net8.0\NotificationService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net8.0\ref\NotificationService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net8.0\NotificationService.Domain.sourcelink.json

@@ -17,4 +17,10 @@ public sealed class PickupPoint
             DistrictId = districtId,
             Name = string.IsNullOrWhiteSpace(name) ? throw new ArgumentException("Name required") : name.Trim()
         };
+
+    public void Update(Guid districtId, string name)
+    {
+        DistrictId = districtId;
+        Name = string.IsNullOrWhiteSpace(name) ? throw new ArgumentException("Name required") : name.Trim();
+    }
 }

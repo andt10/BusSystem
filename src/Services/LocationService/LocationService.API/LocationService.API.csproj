@@ -19,6 +19,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.AspNetCore\Bus.BuildingBlocks.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.Observability\Bus.BuildingBlocks.Observability.csproj" />
     <ProjectReference Include="..\LocationService.Application\LocationService.Application.csproj" />
     <ProjectReference Include="..\LocationService.Infrastructure\LocationService.Infrastructure.csproj" />
   </ItemGroup>

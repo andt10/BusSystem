@@ -37,4 +37,15 @@ public sealed class PricingTier
 
     public bool IsEffectiveOn(DateOnly date) =>
         date >= EffectiveFrom && (EffectiveTo is null || date <= EffectiveTo);
+
+    public void Update(VehicleType vehicleType, decimal ratePerKmVnd, DateOnly effectiveFrom, DateOnly? effectiveTo)
+    {
+        if (ratePerKmVnd < 0)
+            throw new ArgumentOutOfRangeException(nameof(ratePerKmVnd));
+
+        VehicleType = vehicleType;
+        RatePerKmVnd = ratePerKmVnd;
+        EffectiveFrom = effectiveFrom;
+        EffectiveTo = effectiveTo;
+    }
 }

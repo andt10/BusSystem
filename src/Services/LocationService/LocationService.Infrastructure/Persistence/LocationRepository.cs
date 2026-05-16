@@ -9,6 +9,9 @@ public sealed class LocationRepository(LocationDbContext db) : ILocationReposito
         await db.Districts.AddAsync(district, cancellationToken);
 
 
+    public Task<District?> GetDistrictByIdAsync(Guid id, CancellationToken cancellationToken = default) =>
+        db.Districts.FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
+
     public async Task<bool> DeleteDistrictAsync(Guid id, CancellationToken cancellationToken = default)
     {
         var district = await db.Districts.FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
@@ -33,8 +36,38 @@ public sealed class LocationRepository(LocationDbContext db) : ILocationReposito
     public async Task AddPickupPointAsync(PickupPoint point, CancellationToken cancellationToken = default) =>
         await db.PickupPoints.AddAsync(point, cancellationToken);
 
+    public Task<PickupPoint?> GetPickupPointByIdAsync(Guid id, CancellationToken cancellationToken = default) =>
+        db.PickupPoints.FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
+
+    public async Task<bool> DeletePickupPointAsync(Guid id, CancellationToken cancellationToken = default)
+    {
+        var point = await db.PickupPoints.FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
+        if (point is null)
+            return false;
+
+        var waypoints = await db.Waypoints.Where(x => x.PickupPointId == id).ToListAsync(cancellationToken);
+        if (waypoints.Count > 0)
+            db.Waypoints.RemoveRange(waypoints);
+
+        db.PickupPoints.Remove(point);
+        return true;
+    }
+
     public async Task AddWaypointAsync(Waypoint waypoint, CancellationToken cancellationToken = default) =>
         await db.Waypoints.AddAsync(waypoint, cancellationToken);
+
+    public Task<Waypoint?> GetWaypointByIdAsync(Guid id, CancellationToken cancellationToken = default) =>
+        db.Waypoints.FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
+
+    public async Task<bool> DeleteWaypointAsync(Guid id, CancellationToken cancellationToken = default)
+    {
+        var waypoint = await db.Waypoints.FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
+        if (waypoint is null)
+            return false;
+
+        db.Waypoints.Remove(waypoint);
+        return true;
+    }
 
   
 

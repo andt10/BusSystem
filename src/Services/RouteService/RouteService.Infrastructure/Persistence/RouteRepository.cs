@@ -10,6 +10,19 @@ public sealed class RouteRepository(RouteDbContext db) : IRouteRepository
         await db.Routes.AddAsync(route, cancellationToken);
     }
 
+    public Task<Route?> GetByIdAsync(Guid id, CancellationToken cancellationToken = default) =>
+        db.Routes.FirstOrDefaultAsync(r => r.Id == id, cancellationToken);
+
+    public async Task<bool> DeleteAsync(Guid id, CancellationToken cancellationToken = default)
+    {
+        var route = await db.Routes.FirstOrDefaultAsync(r => r.Id == id, cancellationToken);
+        if (route is null)
+            return false;
+
+        db.Routes.Remove(route);
+        return true;
+    }
+
     public async Task<(IReadOnlyList<Route> Items, int TotalCount)> ListAsync(
         int page,
         int pageSize,

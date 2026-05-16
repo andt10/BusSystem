@@ -9,11 +9,13 @@
 
   <ItemGroup>
     <PackageReference Include="MassTransit.Abstractions" Version="8.3.4" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\..\BuildingBlocks\Bus.BuildingBlocks.Contracts\Bus.BuildingBlocks.Contracts.csproj" />
+    <ProjectReference Include="..\SchedulingService.Domain\SchedulingService.Domain.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BookingService.Domain/1.0.0": {
+        "dependencies": {
+          "Bus.BuildingBlocks.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "BookingService.Domain.dll": {}
+        }
+      },
+      "Bus.BuildingBlocks.Contracts/1.0.0": {
+        "runtime": {
+          "Bus.BuildingBlocks.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BookingService.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Bus.BuildingBlocks.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -14,6 +14,6 @@ public sealed class GetCurrentUserQueryHandler(UserManager<ApplicationUser> user
             return null;
 
         var roles = await userManager.GetRolesAsync(user);
-        return new CurrentUserDto(user.Id, user.Email ?? "", user.DisplayName, roles.ToArray());
+        return new CurrentUserDto(user.Id, user.Email ?? "", user.DisplayName, user.PhoneNumber, roles.ToArray());
     }
 }

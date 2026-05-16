@@ -1,0 +1,12 @@
+# Local development overrides — use with: docker compose up
+# For hot-reload on a single service, run `dotnet watch` on the host instead of the container.
+services:
+  identity-api:
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+  booking-api:
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+  api-gateway:
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development

@@ -1,0 +1,13 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.sourcelink.json
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\bin\Debug\net8.0\Bus.BuildingBlocks.Observability.deps.json
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\bin\Debug\net8.0\Bus.BuildingBlocks.Observability.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\bin\Debug\net8.0\Bus.BuildingBlocks.Observability.pdb
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\refint\Bus.BuildingBlocks.Observability.dll
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\Bus.BuildingBlocks.Observability.pdb
+c:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Observability\obj\Debug\net8.0\ref\Bus.BuildingBlocks.Observability.dll

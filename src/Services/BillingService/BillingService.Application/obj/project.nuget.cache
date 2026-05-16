@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "4vxMOw/5sg4=",
+  "dgSpecHash": "MuyqLjWMK/s=",
   "success": true,
   "projectFilePath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\BillingService\\BillingService.Application\\BillingService.Application.csproj",
   "expectedPackageFiles": [
@@ -9,7 +9,8 @@
     "C:\\Users\\ANDT10\\.nuget\\packages\\masstransit.abstractions\\8.3.4\\masstransit.abstractions.8.3.4.nupkg.sha512",
     "C:\\Users\\ANDT10\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
     "C:\\Users\\ANDT10\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
-    "C:\\Users\\ANDT10\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    "C:\\Users\\ANDT10\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\ANDT10\\.nuget\\packages\\questpdf\\2024.12.3\\questpdf.2024.12.3.nupkg.sha512"
   ],
   "logs": []
 }

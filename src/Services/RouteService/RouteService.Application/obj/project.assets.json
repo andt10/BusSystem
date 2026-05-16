@@ -408,8 +408,8 @@
             "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Common\\Bus.BuildingBlocks.Common.csproj": {
               "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Common\\Bus.BuildingBlocks.Common.csproj"
             },
-            "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
-              "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
+            "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+              "projectPath": "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
             },
             "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\RouteService\\RouteService.Domain\\RouteService.Domain.csproj": {
               "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\RouteService\\RouteService.Domain\\RouteService.Domain.csproj"
@@ -427,7 +427,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -470,7 +470,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

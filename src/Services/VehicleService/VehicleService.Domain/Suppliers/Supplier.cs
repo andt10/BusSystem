@@ -29,6 +29,18 @@ public sealed class Supplier
         };
     }
 
+    public void Update(string name, string contractNo, decimal fuelAdjustmentCoefficient)
+    {
+        if (string.IsNullOrWhiteSpace(name))
+            throw new ArgumentException("Name required", nameof(name));
+        if (fuelAdjustmentCoefficient <= 0)
+            throw new ArgumentOutOfRangeException(nameof(fuelAdjustmentCoefficient));
+
+        Name = name.Trim();
+        ContractNo = (contractNo ?? string.Empty).Trim();
+        FuelAdjustmentCoefficient = fuelAdjustmentCoefficient;
+    }
+
     public void AddTier(VehicleType vehicleType, decimal ratePerKmVnd, DateOnly effectiveFrom, DateOnly? effectiveTo, Guid? tierId = null)
     {
         PricingTiers.Add(PricingTier.Create(Id, vehicleType, ratePerKmVnd, effectiveFrom, effectiveTo, tierId));

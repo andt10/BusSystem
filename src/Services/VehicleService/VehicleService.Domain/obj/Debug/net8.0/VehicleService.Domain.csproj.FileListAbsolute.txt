@@ -9,3 +9,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleServic
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Domain\obj\Debug\net8.0\refint\VehicleService.Domain.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Domain\obj\Debug\net8.0\VehicleService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Domain\obj\Debug\net8.0\ref\VehicleService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Domain\obj\Debug\net8.0\VehicleService.Domain.sourcelink.json

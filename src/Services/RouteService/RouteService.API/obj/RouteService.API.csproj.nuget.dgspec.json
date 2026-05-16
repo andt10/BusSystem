@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -112,7 +112,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -133,18 +133,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+    "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj",
+        "projectUniqueName": "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj",
         "projectName": "Bus.BuildingBlocks.Contracts",
-        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj",
+        "projectPath": "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj",
         "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\obj\\",
+        "outputPath": "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -177,7 +177,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -198,7 +198,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -230,8 +230,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
-                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
+              "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+                "projectPath": "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
               }
             }
           }
@@ -246,7 +246,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -277,7 +277,145 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj",
+        "projectName": "Bus.BuildingBlocks.Observability",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AspNetCore.HealthChecks.Rabbitmq": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "AspNetCore.HealthChecks.Redis": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "AspNetCore.HealthChecks.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "AspNetCore.HealthChecks.Uris": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "OpenTelemetry.Exporter.Prometheus.AspNetCore": {
+              "target": "Package",
+              "version": "[1.10.0-beta.1, )"
+            },
+            "OpenTelemetry.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "OpenTelemetry.Instrumentation.AspNetCore": {
+              "target": "Package",
+              "version": "[1.10.1, )"
+            },
+            "OpenTelemetry.Instrumentation.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[1.10.0-beta.1, )"
+            },
+            "OpenTelemetry.Instrumentation.Http": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "OpenTelemetry.Instrumentation.Runtime": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Serilog.Enrichers.Environment": {
+              "target": "Package",
+              "version": "[3.0.1, )"
+            },
+            "Serilog.Enrichers.Thread": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Serilog.Sinks.Seq": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -315,6 +453,9 @@
               "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj": {
                 "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj"
               },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj"
+              },
               "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\RouteService\\RouteService.Application\\RouteService.Application.csproj": {
                 "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\RouteService\\RouteService.Application\\RouteService.Application.csproj"
               },
@@ -334,7 +475,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -378,7 +519,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -413,8 +554,8 @@
               "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Common\\Bus.BuildingBlocks.Common.csproj": {
                 "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Common\\Bus.BuildingBlocks.Common.csproj"
               },
-              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
-                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
+              "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+                "projectPath": "c:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
               },
               "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\RouteService\\RouteService.Domain\\RouteService.Domain.csproj": {
                 "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\RouteService\\RouteService.Domain\\RouteService.Domain.csproj"
@@ -432,7 +573,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -475,7 +616,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -519,7 +660,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -540,7 +681,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -588,7 +729,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -621,7 +762,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

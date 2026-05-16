@@ -31,7 +31,13 @@ http.interceptors.response.use(
   (err: AxiosError) => {
     if (err.response?.status === 401) {
       setStoredToken(null)
-      if (!window.location.pathname.startsWith('/login')) {
+      const path = window.location.pathname
+      const publicAuth =
+        path.startsWith('/login') ||
+        path.startsWith('/register') ||
+        path.startsWith('/forgot-password') ||
+        path.startsWith('/reset-password')
+      if (!publicAuth) {
         window.location.assign('/login')
       }
     }

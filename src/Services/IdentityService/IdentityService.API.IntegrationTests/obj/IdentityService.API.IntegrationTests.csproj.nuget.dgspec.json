@@ -1,0 +1,809 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API.IntegrationTests\\IdentityService.API.IntegrationTests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore\\Bus.BuildingBlocks.AspNetCore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore\\Bus.BuildingBlocks.AspNetCore.csproj",
+        "projectName": "Bus.BuildingBlocks.AspNetCore",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore\\Bus.BuildingBlocks.AspNetCore.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj",
+        "projectName": "Bus.BuildingBlocks.Contracts",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj",
+        "projectName": "Bus.BuildingBlocks.EventBus",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MassTransit": {
+              "target": "Package",
+              "version": "[8.3.4, )"
+            },
+            "MassTransit.RabbitMQ": {
+              "target": "Package",
+              "version": "[8.3.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj",
+        "projectName": "Bus.BuildingBlocks.Observability",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AspNetCore.HealthChecks.Rabbitmq": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "AspNetCore.HealthChecks.Redis": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "AspNetCore.HealthChecks.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "AspNetCore.HealthChecks.Uris": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "OpenTelemetry.Exporter.Prometheus.AspNetCore": {
+              "target": "Package",
+              "version": "[1.10.0-beta.1, )"
+            },
+            "OpenTelemetry.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "OpenTelemetry.Instrumentation.AspNetCore": {
+              "target": "Package",
+              "version": "[1.10.1, )"
+            },
+            "OpenTelemetry.Instrumentation.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[1.10.0-beta.1, )"
+            },
+            "OpenTelemetry.Instrumentation.Http": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "OpenTelemetry.Instrumentation.Runtime": {
+              "target": "Package",
+              "version": "[1.10.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Serilog.Enrichers.Environment": {
+              "target": "Package",
+              "version": "[3.0.1, )"
+            },
+            "Serilog.Enrichers.Thread": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Serilog.Sinks.Seq": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API.IntegrationTests\\IdentityService.API.IntegrationTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API.IntegrationTests\\IdentityService.API.IntegrationTests.csproj",
+        "projectName": "IdentityService.API.IntegrationTests",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API.IntegrationTests\\IdentityService.API.IntegrationTests.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API.IntegrationTests\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API\\IdentityService.API.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API\\IdentityService.API.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Mvc.Testing": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.11.1, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API\\IdentityService.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API\\IdentityService.API.csproj",
+        "projectName": "IdentityService.API",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API\\IdentityService.API.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore\\Bus.BuildingBlocks.AspNetCore.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore\\Bus.BuildingBlocks.AspNetCore.csproj"
+              },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus\\Bus.BuildingBlocks.EventBus.csproj"
+              },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability\\Bus.BuildingBlocks.Observability.csproj"
+              },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj"
+              },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure\\IdentityService.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure\\IdentityService.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj",
+        "projectName": "IdentityService.Application",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts\\Bus.BuildingBlocks.Contracts.csproj"
+              },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.10.0, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[11.10.0, )"
+            },
+            "MassTransit.Abstractions": {
+              "target": "Package",
+              "version": "[8.3.4, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.4.1, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj",
+        "projectName": "IdentityService.Domain",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Identity.Stores": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure\\IdentityService.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure\\IdentityService.Infrastructure.csproj",
+        "projectName": "IdentityService.Infrastructure",
+        "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure\\IdentityService.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\ANDT10\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ANDT10\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application\\IdentityService.Application.csproj"
+              },
+              "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj": {
+                "projectPath": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain\\IdentityService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.2.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

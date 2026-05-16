@@ -41,8 +41,13 @@ export function LoginPage() {
             Đăng nhập
           </Button>
         </Form>
+        <Typography.Paragraph style={{ marginTop: 8, marginBottom: 0 }}>
+          <Link to="/forgot-password">Quên mật khẩu?</Link>
+        </Typography.Paragraph>
         <Typography.Paragraph style={{ marginTop: 16, marginBottom: 0 }}>
-          Chưa có tài khoản? <Link to="/register">Đăng ký</Link>
+          Chưa có tài khoản? <Link to="/register/user">Đăng ký người dùng</Link>
+          {' · '}
+          <Link to="/register">Đăng ký nhân viên</Link>
         </Typography.Paragraph>
       </Card>
     </div>

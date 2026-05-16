@@ -28,4 +28,16 @@ public sealed class Route
             CreatedAt = DateTimeOffset.UtcNow
         };
     }
+
+    public void Update(string name, RouteType routeType, decimal distanceKm)
+    {
+        if (string.IsNullOrWhiteSpace(name))
+            throw new ArgumentException("Name is required.", nameof(name));
+        if (distanceKm < 0)
+            throw new ArgumentOutOfRangeException(nameof(distanceKm));
+
+        Name = name.Trim();
+        RouteType = routeType;
+        DistanceKm = distanceKm;
+    }
 }

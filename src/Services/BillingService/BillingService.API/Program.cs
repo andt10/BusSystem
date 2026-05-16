@@ -3,11 +3,14 @@ using BillingService.Application;
 using BillingService.Infrastructure;
 using BillingService.Infrastructure.Persistence;
 using Bus.BuildingBlocks.AspNetCore;
+using Bus.BuildingBlocks.Observability;
 using Bus.BuildingBlocks.EventBus;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.AddBusObservability("billing", hc =>
+    hc.AddSqlServerReady(builder.Configuration, "BillingDb").AddRabbitMqReady(builder.Configuration));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddBillingApplication();
@@ -29,6 +32,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseBusDefaults();
+app.UseBusObservability();
 app.MapGet("/health", () => Results.Ok(new { status = "ok", service = "billing" }));
 app.MapBillingEndpoints();
 

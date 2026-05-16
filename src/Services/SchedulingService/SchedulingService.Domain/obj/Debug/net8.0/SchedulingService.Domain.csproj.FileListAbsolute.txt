@@ -9,3 +9,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\Scheduling
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\refint\SchedulingService.Domain.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\ref\SchedulingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Domain\obj\Debug\net8.0\SchedulingService.Domain.sourcelink.json

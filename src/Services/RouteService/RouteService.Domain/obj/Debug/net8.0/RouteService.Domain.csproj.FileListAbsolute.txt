@@ -9,3 +9,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Do
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Domain\obj\Debug\net8.0\refint\RouteService.Domain.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Domain\obj\Debug\net8.0\RouteService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Domain\obj\Debug\net8.0\ref\RouteService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Domain\obj\Debug\net8.0\RouteService.Domain.sourcelink.json

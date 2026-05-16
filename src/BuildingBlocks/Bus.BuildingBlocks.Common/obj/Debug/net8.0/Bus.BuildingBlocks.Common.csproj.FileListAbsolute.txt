@@ -9,3 +9,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Com
 C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\refint\Bus.BuildingBlocks.Common.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\ref\Bus.BuildingBlocks.Common.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\BuildingBlocks\Bus.BuildingBlocks.Common\obj\Debug\net8.0\Bus.BuildingBlocks.Common.sourcelink.json

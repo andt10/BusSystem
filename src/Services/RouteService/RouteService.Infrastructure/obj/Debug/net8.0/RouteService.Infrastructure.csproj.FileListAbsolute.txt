@@ -15,3 +15,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.In
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.genruntimeconfig.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\ref\RouteService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\RouteService\RouteService.Infrastructure\obj\Debug\net8.0\RouteService.Infrastructure.sourcelink.json

@@ -4,6 +4,10 @@ import * as api from '../api/locationApi'
 import type { DistrictDto, PickupPointDto, WaypointDto } from '../api/locationApi'
 import { apiErrorMessage } from '../../../shared/api/http'
 
+type EditDistrict = DistrictDto | null
+type EditPickup = PickupPointDto | null
+type EditWaypoint = WaypointDto | null
+
 export function LocationsPage() {
   const { message, modal } = App.useApp()
   const [districts, setDistricts] = useState<DistrictDto[]>([])
@@ -12,17 +16,18 @@ export function LocationsPage() {
   const [districtFilter, setDistrictFilter] = useState<string | undefined>()
   const [pickupForWaypoints, setPickupForWaypoints] = useState<string | undefined>()
   const [districtModal, setDistrictModal] = useState(false)
+  const [editDistrict, setEditDistrict] = useState<EditDistrict>(null)
   const [pickupModal, setPickupModal] = useState(false)
+  const [editPickup, setEditPickup] = useState<EditPickup>(null)
   const [waypointModal, setWaypointModal] = useState(false)
+  const [editWaypoint, setEditWaypoint] = useState<EditWaypoint>(null)
 
   const loadDistricts = useCallback(async () => {
-    const d = await api.listDistricts()
-    setDistricts(d)
+    setDistricts(await api.listDistricts())
   }, [])
 
   const loadPickups = useCallback(async () => {
-    const p = await api.listPickupPoints(districtFilter)
-    setPickups(p)
+    setPickups(await api.listPickupPoints(districtFilter))
   }, [districtFilter])
 
   const loadWaypoints = useCallback(async () => {
@@ -30,9 +35,12 @@ export function LocationsPage() {
       setWaypoints([])
       return
     }
-    const w = await api.listWaypoints(pickupForWaypoints)
-    setWaypoints(w)
+    setWaypoints(await api.listWaypoints(pickupForWaypoints))
   }, [pickupForWaypoints])
+
+  const reloadAll = useCallback(async () => {
+    await Promise.all([loadDistricts(), loadPickups(), loadWaypoints()])
+  }, [loadDistricts, loadPickups, loadWaypoints])
 
   useEffect(() => {
     void loadDistricts()
@@ -45,6 +53,24 @@ export function LocationsPage() {
   useEffect(() => {
     void loadWaypoints()
   }, [loadWaypoints])
+
+  const confirmDelete = (title: string, content: string, onOk: () => Promise<void>) =>
+    modal.confirm({
+      title,
+      content,
+      okText: 'Xóa',
+      cancelText: 'Hủy',
+      okButtonProps: { danger: true },
+      onOk: async () => {
+        try {
+          await onOk()
+          message.success('Đã xóa')
+          await reloadAll()
+        } catch (e) {
+          message.error(apiErrorMessage(e))
+        }
+      },
+    })
 
   return (
     <div>
@@ -63,35 +89,27 @@ export function LocationsPage() {
                   dataSource={districts}
                   columns={[
                     { title: 'Tên', dataIndex: 'name' },
-                    { title: 'Id', dataIndex: 'id', ellipsis: true },
                     {
                       title: 'Thao tác',
                       key: 'actions',
-                      width: 120,
+                      width: 160,
                       render: (_, record: DistrictDto) => (
-                        <Button
-                          danger
-                          onClick={() =>
-                            modal.confirm({
-                              title: 'Xóa quận/huyện?',
-                              content: `Bạn có chắc muốn xóa "${record.name}" không?`,
-                              okText: 'Xóa',
-                              cancelText: 'Hủy',
-                              okButtonProps: { danger: true },
-                              onOk: async () => {
-                                try {
-                                  await api.deleteDistrict(record.id)
-                                  message.success('Đã xóa')
-                                  await Promise.all([loadDistricts(), loadPickups(), loadWaypoints()])
-                                } catch (e) {
-                                  message.error(apiErrorMessage(e))
-                                }
-                              },
-                            })
-                          }
-                        >
-                          Xóa
-                        </Button>
+                        <Space>
+                          <Button size="small" onClick={() => setEditDistrict(record)}>
+                            Sửa
+                          </Button>
+                          <Button
+                            size="small"
+                            danger
+                            onClick={() =>
+                              confirmDelete('Xóa quận/huyện?', `Xóa "${record.name}"?`, async () => {
+                                await api.deleteDistrict(record.id)
+                              })
+                            }
+                          >
+                            Xóa
+                          </Button>
+                        </Space>
                       ),
                     },
                   ]}
@@ -122,8 +140,34 @@ export function LocationsPage() {
                   dataSource={pickups}
                   columns={[
                     { title: 'Tên', dataIndex: 'name' },
-                    { title: 'DistrictId', dataIndex: 'districtId', ellipsis: true },
-                    { title: 'Id', dataIndex: 'id', ellipsis: true },
+                    {
+                      title: 'Quận/huyện',
+                      dataIndex: 'districtId',
+                      render: (id: string) => districts.find((d) => d.id === id)?.name ?? id,
+                    },
+                    {
+                      title: 'Thao tác',
+                      key: 'actions',
+                      width: 160,
+                      render: (_, record: PickupPointDto) => (
+                        <Space>
+                          <Button size="small" onClick={() => setEditPickup(record)}>
+                            Sửa
+                          </Button>
+                          <Button
+                            size="small"
+                            danger
+                            onClick={() =>
+                              confirmDelete('Xóa điểm đón?', `Xóa "${record.name}"?`, async () => {
+                                await api.deletePickupPoint(record.id)
+                              })
+                            }
+                          >
+                            Xóa
+                          </Button>
+                        </Space>
+                      ),
+                    },
                   ]}
                 />
               </Space>
@@ -155,6 +199,29 @@ export function LocationsPage() {
                     { title: 'Thứ tự', dataIndex: 'sequence', width: 90 },
                     { title: 'Vĩ độ', dataIndex: 'latitude' },
                     { title: 'Kinh độ', dataIndex: 'longitude' },
+                    {
+                      title: 'Thao tác',
+                      key: 'actions',
+                      width: 160,
+                      render: (_, record: WaypointDto) => (
+                        <Space>
+                          <Button size="small" onClick={() => setEditWaypoint(record)}>
+                            Sửa
+                          </Button>
+                          <Button
+                            size="small"
+                            danger
+                            onClick={() =>
+                              confirmDelete('Xóa waypoint?', 'Bạn có chắc muốn xóa waypoint này?', async () => {
+                                await api.deleteWaypoint(record.id)
+                              })
+                            }
+                          >
+                            Xóa
+                          </Button>
+                        </Space>
+                      ),
+                    },
                   ]}
                 />
               </Space>
@@ -193,6 +260,38 @@ export function LocationsPage() {
       </Modal>
 
       <Modal
+        title="Sửa quận/huyện"
+        open={editDistrict !== null}
+        onCancel={() => setEditDistrict(null)}
+        footer={null}
+        destroyOnHidden
+      >
+        {editDistrict && (
+          <Form
+            layout="vertical"
+            initialValues={{ name: editDistrict.name }}
+            onFinish={async (v: { name: string }) => {
+              try {
+                await api.updateDistrict(editDistrict.id, v.name)
+                message.success('Đã cập nhật')
+                setEditDistrict(null)
+                await loadDistricts()
+              } catch (e) {
+                message.error(apiErrorMessage(e))
+              }
+            }}
+          >
+            <Form.Item name="name" label="Tên" rules={[{ required: true }]}>
+              <Input />
+            </Form.Item>
+            <Button type="primary" htmlType="submit">
+              Lưu
+            </Button>
+          </Form>
+        )}
+      </Modal>
+
+      <Modal
         title="Thêm điểm đón"
         open={pickupModal}
         onCancel={() => setPickupModal(false)}
@@ -225,6 +324,41 @@ export function LocationsPage() {
       </Modal>
 
       <Modal
+        title="Sửa điểm đón"
+        open={editPickup !== null}
+        onCancel={() => setEditPickup(null)}
+        footer={null}
+        destroyOnHidden
+      >
+        {editPickup && (
+          <Form
+            layout="vertical"
+            initialValues={{ districtId: editPickup.districtId, name: editPickup.name }}
+            onFinish={async (v: { districtId: string; name: string }) => {
+              try {
+                await api.updatePickupPoint(editPickup.id, v.districtId, v.name)
+                message.success('Đã cập nhật')
+                setEditPickup(null)
+                await loadPickups()
+              } catch (e) {
+                message.error(apiErrorMessage(e))
+              }
+            }}
+          >
+            <Form.Item name="districtId" label="Quận/huyện" rules={[{ required: true }]}>
+              <Select options={districts.map((d) => ({ value: d.id, label: d.name }))} />
+            </Form.Item>
+            <Form.Item name="name" label="Tên điểm đón" rules={[{ required: true }]}>
+              <Input />
+            </Form.Item>
+            <Button type="primary" htmlType="submit">
+              Lưu
+            </Button>
+          </Form>
+        )}
+      </Modal>
+
+      <Modal
         title="Thêm waypoint"
         open={waypointModal}
         onCancel={() => setWaypointModal(false)}
@@ -234,11 +368,7 @@ export function LocationsPage() {
         <Form
           layout="vertical"
           initialValues={{ sequence: 0 }}
-          onFinish={async (v: {
-            latitude: number
-            longitude: number
-            sequence: number
-          }) => {
+          onFinish={async (v: { latitude: number; longitude: number; sequence: number }) => {
             if (!pickupForWaypoints) return
             try {
               await api.createWaypoint({
@@ -268,6 +398,48 @@ export function LocationsPage() {
             Lưu
           </Button>
         </Form>
+      </Modal>
+
+      <Modal
+        title="Sửa waypoint"
+        open={editWaypoint !== null}
+        onCancel={() => setEditWaypoint(null)}
+        footer={null}
+        destroyOnHidden
+      >
+        {editWaypoint && (
+          <Form
+            layout="vertical"
+            initialValues={{
+              latitude: editWaypoint.latitude,
+              longitude: editWaypoint.longitude,
+              sequence: editWaypoint.sequence,
+            }}
+            onFinish={async (v: { latitude: number; longitude: number; sequence: number }) => {
+              try {
+                await api.updateWaypoint(editWaypoint.id, v)
+                message.success('Đã cập nhật')
+                setEditWaypoint(null)
+                await loadWaypoints()
+              } catch (e) {
+                message.error(apiErrorMessage(e))
+              }
+            }}
+          >
+            <Form.Item name="latitude" label="Vĩ độ" rules={[{ required: true }]}>
+              <InputNumber style={{ width: '100%' }} step={0.000001} />
+            </Form.Item>
+            <Form.Item name="longitude" label="Kinh độ" rules={[{ required: true }]}>
+              <InputNumber style={{ width: '100%' }} step={0.000001} />
+            </Form.Item>
+            <Form.Item name="sequence" label="Thứ tự" rules={[{ required: true }]}>
+              <InputNumber style={{ width: '100%' }} />
+            </Form.Item>
+            <Button type="primary" htmlType="submit">
+              Lưu
+            </Button>
+          </Form>
+        )}
       </Modal>
     </div>
   )

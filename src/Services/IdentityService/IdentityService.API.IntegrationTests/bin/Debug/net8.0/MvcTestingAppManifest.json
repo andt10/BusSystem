@@ -1,0 +1,10 @@
+{
+  "Bus.BuildingBlocks.AspNetCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.AspNetCore",
+  "Bus.BuildingBlocks.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Contracts",
+  "Bus.BuildingBlocks.EventBus, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.EventBus",
+  "Bus.BuildingBlocks.Observability, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\BuildingBlocks\\Bus.BuildingBlocks.Observability",
+  "IdentityService.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.API",
+  "IdentityService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Application",
+  "IdentityService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Domain",
+  "IdentityService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\ANDT10\\source\\repos\\BusSystem\\src\\Services\\IdentityService\\IdentityService.Infrastructure"
+}

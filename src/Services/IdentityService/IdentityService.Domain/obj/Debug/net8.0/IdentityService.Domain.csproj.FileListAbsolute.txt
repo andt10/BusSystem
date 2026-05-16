@@ -10,3 +10,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityServ
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Domain\obj\Debug\net8.0\refint\IdentityService.Domain.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Domain\obj\Debug\net8.0\IdentityService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Domain\obj\Debug\net8.0\ref\IdentityService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Domain\obj\Debug\net8.0\IdentityService.Domain.sourcelink.json

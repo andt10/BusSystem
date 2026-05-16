@@ -13,3 +13,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationServ
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Application\bin\Debug\net8.0\LocationService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Application\obj\Debug\net8.0\LocationService.Application.csproj.AssemblyReference.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Application\obj\Debug\net8.0\Location.C966D45C.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Application\obj\Debug\net8.0\LocationService.Application.sourcelink.json

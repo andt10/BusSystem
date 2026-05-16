@@ -16,4 +16,6 @@ public sealed class District
             Name = string.IsNullOrWhiteSpace(name) ? throw new ArgumentException("Name required") : name.Trim()
         };
 
+    public void Rename(string name) =>
+        Name = string.IsNullOrWhiteSpace(name) ? throw new ArgumentException("Name required") : name.Trim();
 }

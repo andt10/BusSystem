@@ -15,3 +15,10 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleServic
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.csproj.AssemblyReference.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleS.E187C719.Up2Date
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.genruntimeconfig.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\obj\Debug\net8.0\VehicleService.Infrastructure.sourcelink.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Application.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\VehicleService.Application.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.EventBus.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.EventBus.pdb

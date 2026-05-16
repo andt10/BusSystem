@@ -8,6 +8,11 @@ services:
       - "1433:1433"
     volumes:
       - sqlserver_data:/var/opt/mssql
+    healthcheck:
+      test: /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "Your_password123!" -C -Q "SELECT 1" || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 10
 
   rabbitmq:
     image: rabbitmq:3-management
@@ -19,6 +24,208 @@ services:
     image: redis:7-alpine
     ports:
       - "6379:6379"
+
+  seq:
+    image: datalust/seq:latest
+    environment:
+      ACCEPT_EULA: "Y"
+    ports:
+      - "5341:80"
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.62
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports:
+      - "16686:16686"
+      - "4317:4317"
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    volumes:
+      - ./docker/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+
+  identity-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/IdentityService/IdentityService.API/IdentityService.API.csproj
+    entrypoint: ["dotnet", "IdentityService.API.dll"]
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__IdentityDb: Server=sqlserver;Database=IdentityDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+      RabbitMq__Host: rabbitmq
+    ports:
+      - "5107:8080"
+    depends_on:
+      - sqlserver
+      - seq
+      - jaeger
+
+  route-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/RouteService/RouteService.API/RouteService.API.csproj
+    entrypoint: ["dotnet", "RouteService.API.dll"]
+    environment:
+      ConnectionStrings__RouteDb: Server=sqlserver;Database=RouteDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      Redis__Configuration: redis:6379
+      RabbitMq__Host: rabbitmq
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5101:8080"
+    depends_on:
+      - sqlserver
+      - redis
+      - rabbitmq
+
+  location-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/LocationService/LocationService.API/LocationService.API.csproj
+    entrypoint: ["dotnet", "LocationService.API.dll"]
+    environment:
+      ConnectionStrings__LocationDb: Server=sqlserver;Database=LocationDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      Redis__Configuration: redis:6379
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5102:8080"
+    depends_on:
+      - sqlserver
+      - redis
+
+  vehicle-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/VehicleService/VehicleService.API/VehicleService.API.csproj
+    entrypoint: ["dotnet", "VehicleService.API.dll"]
+    environment:
+      ConnectionStrings__VehicleDb: Server=sqlserver;Database=VehicleDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      RabbitMq__Host: rabbitmq
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5103:8080"
+    depends_on:
+      - sqlserver
+
+  billing-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/BillingService/BillingService.API/BillingService.API.csproj
+    entrypoint: ["dotnet", "BillingService.API.dll"]
+    environment:
+      ConnectionStrings__BillingDb: Server=sqlserver;Database=BillingDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      RabbitMq__Host: rabbitmq
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5104:8080"
+    depends_on:
+      - sqlserver
+      - rabbitmq
+
+  scheduling-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/SchedulingService/SchedulingService.API/SchedulingService.API.csproj
+    entrypoint: ["dotnet", "SchedulingService.API.dll"]
+    environment:
+      ConnectionStrings__SchedulingDb: Server=sqlserver;Database=SchedulingDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      RabbitMq__Host: rabbitmq
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5105:8080"
+    depends_on:
+      - sqlserver
+      - rabbitmq
+
+  notification-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/NotificationService/NotificationService.API/NotificationService.API.csproj
+    entrypoint: ["dotnet", "NotificationService.API.dll"]
+    environment:
+      ConnectionStrings__NotificationDb: Server=sqlserver;Database=NotificationDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      RabbitMq__Host: rabbitmq
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5106:8080"
+    depends_on:
+      - sqlserver
+      - rabbitmq
+
+  booking-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/Services/BookingService/BookingService.API/BookingService.API.csproj
+    entrypoint: ["dotnet", "BookingService.API.dll"]
+    environment:
+      ConnectionStrings__BookingDb: Server=sqlserver;Database=BookingDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True
+      VehicleService__BaseUrl: http://vehicle-api:8080
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5108:8080"
+    depends_on:
+      - sqlserver
+      - vehicle-api
+
+  api-gateway:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dotnet-api
+      args:
+        PROJECT_PATH: src/ApiGateway/Bus.ApiGateway/Bus.ApiGateway.csproj
+    entrypoint: ["dotnet", "Bus.ApiGateway.dll"]
+    environment:
+      Observability__SeqServerUrl: http://seq:80
+      Observability__OtlpEndpoint: http://jaeger:4317
+    ports:
+      - "5000:8080"
+    depends_on:
+      - identity-api
+      - route-api
+      - booking-api
+
+  admin-web:
+    build:
+      context: .
+      dockerfile: src/WebApps/Bus.AdminWeb/Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - api-gateway
 
 volumes:
   sqlserver_data:

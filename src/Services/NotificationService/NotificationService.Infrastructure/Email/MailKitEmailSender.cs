@@ -8,18 +8,28 @@ namespace NotificationService.Infrastructure.Email;
 
 public sealed class MailKitEmailSender(IOptions<SmtpOptions> options, ILogger<MailKitEmailSender> logger) : IEmailSender
 {
-    public async Task SendAsync(string subject, string body, CancellationToken cancellationToken = default)
+    public Task SendAsync(string subject, string body, CancellationToken cancellationToken = default) =>
+        SendToAsync(options.Value.To, subject, body, cancellationToken);
+
+    public async Task SendToAsync(
+        string toEmail,
+        string subject,
+        string body,
+        CancellationToken cancellationToken = default)
     {
         var opt = options.Value;
         if (string.IsNullOrWhiteSpace(opt.Host))
         {
-            logger.LogInformation("SMTP not configured. Skipping email. Subject={Subject}", subject);
+            logger.LogInformation(
+                "SMTP not configured. Skipping email. To={To} Subject={Subject}",
+                toEmail,
+                subject);
             return;
         }
 
         var message = new MimeMessage();
         message.From.Add(MailboxAddress.Parse(opt.From));
-        message.To.Add(MailboxAddress.Parse(opt.To));
+        message.To.Add(MailboxAddress.Parse(toEmail));
         message.Subject = subject;
         message.Body = new TextPart("plain") { Text = body };
 

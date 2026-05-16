@@ -15,3 +15,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleServic
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Application\bin\Debug\net8.0\VehicleService.Domain.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Application\obj\Debug\net8.0\VehicleS.851A58E3.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\VehicleService\VehicleService.Application\obj\Debug\net8.0\VehicleService.Application.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchedulingService.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22f79ce78acc5c7454ee396d966290702d274366")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchedulingService.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchedulingService.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

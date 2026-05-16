@@ -1,0 +1,12 @@
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\bin\Debug\net8.0\PricingService.Domain.deps.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\bin\Debug\net8.0\PricingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\bin\Debug\net8.0\PricingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.AssemblyInfoInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.AssemblyInfo.cs
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.sourcelink.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\refint\PricingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\PricingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\PricingService\PricingService.Domain\obj\Debug\net8.0\ref\PricingService.Domain.dll

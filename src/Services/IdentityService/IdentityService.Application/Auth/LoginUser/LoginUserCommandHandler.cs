@@ -8,7 +8,8 @@ namespace IdentityService.Application.Auth.LoginUser;
 public sealed class LoginUserCommandHandler(
     UserManager<ApplicationUser> userManager,
     SignInManager<ApplicationUser> signInManager,
-    IJwtTokenService jwtTokenService)
+    IJwtTokenService jwtTokenService,
+    IRefreshTokenService refreshTokenService)
     : IRequestHandler<LoginUserCommand, AuthOperationResponse>
 {
     public async Task<AuthOperationResponse> Handle(LoginUserCommand request, CancellationToken cancellationToken)
@@ -24,7 +25,12 @@ public sealed class LoginUserCommandHandler(
             return AuthOperationResponse.Fail("Invalid email or password.");
 
         var roles = await userManager.GetRolesAsync(user);
-        var token = jwtTokenService.CreateAccessToken(user, roles);
-        return AuthOperationResponse.Ok(token);
+        var access = jwtTokenService.CreateAccessToken(user, roles);
+        var (refresh, refreshSeconds) = await refreshTokenService.IssueAsync(user, cancellationToken);
+        return AuthOperationResponse.Ok(access with
+        {
+            RefreshToken = refresh,
+            RefreshExpiresInSeconds = refreshSeconds
+        });
     }
 }

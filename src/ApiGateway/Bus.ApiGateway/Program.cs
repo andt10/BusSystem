@@ -1,6 +1,7 @@
 using System.Text;
 using System.Threading.RateLimiting;
 using Bus.BuildingBlocks.AspNetCore;
+using Bus.BuildingBlocks.Observability;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.IdentityModel.Tokens;
@@ -9,6 +10,7 @@ using Ocelot.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.AddBusObservability("gateway");
 builder.Configuration.AddJsonFile("ocelot.json", optional: false, reloadOnChange: true);
 
 var jwtKey = builder.Configuration["Jwt:Key"] ?? "dev-gateway-signing-key-min-32-chars-long!!";
@@ -60,6 +62,7 @@ builder.Services.AddRateLimiter(options =>
 var app = builder.Build();
 
 app.UseBusDefaults();
+app.UseBusObservability();
 app.UseCors();
 app.UseRateLimiter();
 app.UseAuthentication();

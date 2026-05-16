@@ -7,7 +7,7 @@ namespace BillingService.Application.Billing.AddBillingLine;
 
 public sealed class AddBillingLineCommandHandler(
     IBillingPeriodRepository periods,
-    IVehiclePricingClient vehiclePricing,
+    IPricingClient pricing,
     IUnitOfWork unitOfWork) : IRequestHandler<AddBillingLineCommand, Guid>
 {
     public async Task<Guid> Handle(AddBillingLineCommand request, CancellationToken cancellationToken)
@@ -18,7 +18,7 @@ public sealed class AddBillingLineCommandHandler(
         if (period.Status != BillingPeriodStatus.Draft)
             throw new InvalidOperationException("Period is not draft.");
 
-        var snapshot = await vehiclePricing.GetSupplierPricingSnapshotAsync(
+        var snapshot = await pricing.GetSupplierPricingSnapshotAsync(
             period.SupplierId,
             request.VehicleType,
             request.TripDate,

@@ -1,4 +1,5 @@
 using Bus.BuildingBlocks.AspNetCore;
+using Bus.BuildingBlocks.Observability;
 using LocationService.API.Locations;
 using LocationService.Application;
 using LocationService.Infrastructure;
@@ -7,6 +8,8 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.AddBusObservability("location", hc =>
+    hc.AddSqlServerReady(builder.Configuration, "LocationDb").AddRedisReady(builder.Configuration));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddLocationApplication();
@@ -31,6 +34,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseBusDefaults();
+app.UseBusObservability();
 app.MapGet("/health", () => Results.Ok(new { status = "ok", service = "location" }));
 app.MapLocationEndpoints();
 

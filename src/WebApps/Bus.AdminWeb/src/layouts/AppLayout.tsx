@@ -1,9 +1,16 @@
 import {
   AccountBookOutlined,
+  BarChartOutlined,
+  BellOutlined,
+  CalendarOutlined,
+  CarOutlined,
+  FormOutlined,
+  DollarOutlined,
   EnvironmentOutlined,
   LogoutOutlined,
   NodeIndexOutlined,
   PieChartOutlined,
+  TeamOutlined,
   UserOutlined,
 } from '@ant-design/icons'
 import { Button, Dropdown, Layout, Menu, theme, Typography } from 'antd'
@@ -12,7 +19,48 @@ import { useAuth } from '../features/auth/hooks/AuthContext'
 
 const { Header, Sider, Content } = Layout
 
-const menuKeys = ['/', '/locations', '/routes', '/billing'] as const
+const topLevelKeys = [
+  '/',
+  '/locations',
+  '/routes',
+  '/billing',
+  '/vehicles',
+  '/users',
+  '/notifications',
+  '/scheduling',
+  '/bookings/requests',
+  '/bookings/admin',
+] as const
+
+const reportPaths = [
+  '/reports/vehicle-usage',
+  '/reports/bookings',
+  '/reports/cost',
+  '/reports/annual',
+  '/reports/demand',
+] as const
+
+const pricingPaths = ['/pricing/rules', '/pricing/fuel'] as const
+
+const vehiclePaths = [
+  '/vehicles/categories',
+  '/vehicles/fleet',
+  '/vehicles/drivers',
+  '/vehicles/usage',
+  '/vehicles/assignments',
+  '/vehicles',
+] as const
+
+function resolveSelectedKey(pathname: string): string {
+  const report = reportPaths.find((p) => pathname.startsWith(p))
+  if (report) return report
+  const pricing = pricingPaths.find((p) => pathname.startsWith(p))
+  if (pricing) return pricing
+  const vehicle = vehiclePaths.find((p) => pathname.startsWith(p))
+  if (vehicle) return vehicle
+  const top = topLevelKeys.find((k) => (k === '/' ? pathname === '/' : pathname.startsWith(k)))
+  return top ?? '/'
+}
 
 export function AppLayout() {
   const navigate = useNavigate()
@@ -20,8 +68,9 @@ export function AppLayout() {
   const { user, logout } = useAuth()
   const { token } = theme.useToken()
 
-  const selected =
-    menuKeys.find((k) => (k === '/' ? location.pathname === '/' : location.pathname.startsWith(k))) ?? '/'
+  const selected = resolveSelectedKey(location.pathname)
+  const reportsOpen = reportPaths.some((p) => location.pathname.startsWith(p))
+  const pricingOpen = pricingPaths.some((p) => location.pathname.startsWith(p))
 
   return (
     <Layout style={{ minHeight: '100vh' }}>
@@ -43,13 +92,59 @@ export function AppLayout() {
           theme="dark"
           mode="inline"
           selectedKeys={[selected]}
+          defaultOpenKeys={[
+            ...(location.pathname.startsWith('/vehicles') ? ['/vehicles'] : []),
+            ...(reportsOpen ? ['reports'] : []),
+            ...(pricingOpen ? ['pricing'] : []),
+          ]}
           items={[
             { key: '/', icon: <PieChartOutlined />, label: 'Tổng quan' },
             { key: '/locations', icon: <EnvironmentOutlined />, label: 'Địa điểm' },
             { key: '/routes', icon: <NodeIndexOutlined />, label: 'Tuyến' },
             { key: '/billing', icon: <AccountBookOutlined />, label: 'Thanh toán' },
+            {
+              key: '/vehicles',
+              icon: <CarOutlined />,
+              label: 'Xe & NCC',
+              children: [
+                { key: '/vehicles', label: 'Nhà cung cấp' },
+                { key: '/vehicles/categories', label: 'Loại xe' },
+                { key: '/vehicles/fleet', label: 'Đội xe' },
+                { key: '/vehicles/drivers', label: 'Tài xế' },
+                { key: '/vehicles/usage', label: 'Sử dụng xe' },
+                { key: '/vehicles/assignments', label: 'Lịch phân công' },
+              ],
+            },
+            { key: '/bookings/admin', icon: <FormOutlined />, label: 'Booking (Admin)' },
+            { key: '/users', icon: <TeamOutlined />, label: 'Người dùng' },
+            { key: '/notifications', icon: <BellOutlined />, label: 'Thông báo' },
+            { key: '/scheduling', icon: <CalendarOutlined />, label: 'Lịch chạy' },
+            { key: '/bookings/requests', icon: <FormOutlined />, label: 'Yêu cầu xe' },
+            {
+              key: 'pricing',
+              icon: <DollarOutlined />,
+              label: 'Giá',
+              children: [
+                { key: '/pricing/rules', label: 'Quy tắc giá' },
+                { key: '/pricing/fuel', label: 'Giá nhiên liệu' },
+              ],
+            },
+            {
+              key: 'reports',
+              icon: <BarChartOutlined />,
+              label: 'Báo cáo',
+              children: [
+                { key: '/reports/vehicle-usage', label: 'Sử dụng xe' },
+                { key: '/reports/bookings', label: 'Booking' },
+                { key: '/reports/cost', label: 'Chi phí' },
+                { key: '/reports/annual', label: 'Năm' },
+                { key: '/reports/demand', label: 'Nhu cầu xe' },
+              ],
+            },
           ]}
-          onClick={({ key }) => navigate(key)}
+          onClick={({ key }) => {
+            if (key !== 'reports' && key !== 'pricing' && key !== '/vehicles') navigate(key)
+          }}
         />
       </Sider>
       <Layout>

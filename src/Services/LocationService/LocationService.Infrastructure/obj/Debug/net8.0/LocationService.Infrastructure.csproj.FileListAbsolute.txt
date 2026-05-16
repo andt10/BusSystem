@@ -15,3 +15,4 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationServ
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.csproj.AssemblyReference.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\Location.F2EB9669.Up2Date
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.genruntimeconfig.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\LocationService\LocationService.Infrastructure\obj\Debug\net8.0\LocationService.Infrastructure.sourcelink.json

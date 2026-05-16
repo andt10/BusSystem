@@ -1,4 +1,5 @@
 using Bus.BuildingBlocks.AspNetCore;
+using Bus.BuildingBlocks.Observability;
 using Bus.BuildingBlocks.EventBus;
 using Microsoft.EntityFrameworkCore;
 using RouteService.API.Routes;
@@ -7,6 +8,10 @@ using RouteService.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.AddBusObservability("route", hc =>
+    hc.AddSqlServerReady(builder.Configuration, "RouteDb")
+        .AddRedisReady(builder.Configuration)
+        .AddRabbitMqReady(builder.Configuration));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddRouteApplication();
@@ -32,6 +37,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseBusDefaults();
+app.UseBusObservability();
 
 app.MapGet("/health", () => Results.Ok(new { status = "ok", service = "route" }));
 

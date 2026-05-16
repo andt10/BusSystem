@@ -4,7 +4,6 @@ import { useAuth } from '../hooks/AuthContext'
 import { apiErrorMessage } from '../../../shared/api/http'
 
 const roles = [
-  { value: 'Admin', label: 'Admin' },
   { value: 'User', label: 'User' },
   { value: 'Driver', label: 'Driver' },
 ]
@@ -24,10 +23,10 @@ export function RegisterPage() {
         background: 'linear-gradient(135deg, #fff7e6 0%, #fff 50%, #e6f7ff 100%)',
       }}
     >
-      <Card style={{ width: 440, boxShadow: '0 8px 24px rgba(0,0,0,0.08)' }} title="Đăng ký tài khoản">
+      <Card style={{ width: 440, boxShadow: '0 8px 24px rgba(0,0,0,0.08)' }} title="Đăng ký nhân viên / tài xế">
         <Form
           layout="vertical"
-          initialValues={{ role: 'User' }}
+          initialValues={{ role: 'Driver' }}
           onFinish={async (v: {
             email: string
             password: string
@@ -66,6 +65,9 @@ export function RegisterPage() {
         </Form>
         <Typography.Paragraph style={{ marginTop: 16, marginBottom: 0 }}>
           Đã có tài khoản? <Link to="/login">Đăng nhập</Link>
+        </Typography.Paragraph>
+        <Typography.Paragraph type="secondary" style={{ marginTop: 8, marginBottom: 0 }}>
+          Người dùng cuối? <Link to="/register/user">Đăng ký tại đây</Link>
         </Typography.Paragraph>
       </Card>
     </div>

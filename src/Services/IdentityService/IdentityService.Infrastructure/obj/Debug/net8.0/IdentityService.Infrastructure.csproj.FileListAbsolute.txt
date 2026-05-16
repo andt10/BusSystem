@@ -17,3 +17,6 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityServ
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Infrastructure\obj\Debug\net8.0\IdentityService.Infrastructure.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Infrastructure\obj\Debug\net8.0\IdentityService.Infrastructure.genruntimeconfig.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Infrastructure\obj\Debug\net8.0\ref\IdentityService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Infrastructure\obj\Debug\net8.0\IdentityService.Infrastructure.sourcelink.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\IdentityService\IdentityService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb

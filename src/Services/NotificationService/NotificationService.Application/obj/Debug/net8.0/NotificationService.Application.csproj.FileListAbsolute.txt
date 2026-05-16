@@ -13,3 +13,6 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\Notifica
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.csproj.AssemblyReference.cache
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\Notifica.DAFDC56B.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\NotificationService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\bin\Debug\net8.0\NotificationService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\NotificationService\NotificationService.Application\obj\Debug\net8.0\NotificationService.Application.sourcelink.json

@@ -9,3 +9,10 @@ C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\Scheduling
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\refint\SchedulingService.Infrastructure.dll
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.pdb
 C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\ref\SchedulingService.Infrastructure.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\SchedulingService.Domain.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\SchedulingService.Domain.pdb
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\SchedulingService.Infrastructure.sourcelink.json
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\obj\Debug\net8.0\Scheduli.DD8E0DD5.Up2Date
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.dll
+C:\Users\ANDT10\source\repos\BusSystem\src\Services\SchedulingService\SchedulingService.Infrastructure\bin\Debug\net8.0\Bus.BuildingBlocks.Contracts.pdb
